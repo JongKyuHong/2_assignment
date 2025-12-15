@@ -1,0 +1,49 @@
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.cache
+*.VC.db
+*.VC.VC.opendb
+*.VC.db-shm
+*.VC.db-wal
+*.VC.opendb
+Project3.xcodeproj/
+.vscode/
+
+# Build 결과물
+Debug/
+Release/
+x64/
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.lib
+*.log
+
+# Visual Studio Code
+.vscode/
+
+# cpplint 결과물
+cpplint.out
+
+# 임시 파일
+*.tmp
+*.temp
+Thumbs.db
+.DS_Store
+
+# OS 생성 파일
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
